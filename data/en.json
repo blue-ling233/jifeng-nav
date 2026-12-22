@@ -75,6 +75,31 @@
           "title": "设计周刊",
           "url": "https://www.shejizhoukan.com/",
           "description": "The latest design news."
+        },
+        {
+          "title": "TechCrunch",
+          "url": "https://techcrunch.com/",
+          "description": "Technology news covering startups and the tech industry."
+        },
+        {
+          "title": "The Verge",
+          "url": "https://www.theverge.com/",
+          "description": "Coverage of technology, products, and digital culture."
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/",
+          "description": "A magazine covering technology, design, and future trends."
+        },
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/",
+          "description": "A news aggregator for startups and the technology community."
+        },
+        {
+          "title": "InfoQ",
+          "url": "https://www.infoq.com/",
+          "description": "International technology news for software practitioners."
         }
       ]
     },
@@ -111,6 +136,11 @@
           "title": "小众软件",
           "url": "https://faxian.appinn.com/",
           "description": "Discover more interesting apps."
+        },
+        {
+          "title": "BetaList",
+          "url": "https://betalist.com/",
+          "description": "Discover startups that are about to launch."
         }
       ]
     },
@@ -152,6 +182,21 @@
           "title": "UI中国",
           "url": "http://www.ui.cn/",
           "description": "A platform for graphic interaction and interface design discussion, portfolios, and learning."
+        },
+        {
+          "title": "UI Garage",
+          "url": "https://uigarage.net/",
+          "description": "A categorized library of mobile and web interface inspiration."
+        },
+        {
+          "title": "Refero",
+          "url": "https://refero.design/",
+          "description": "A reference library of real product screens and flows."
+        },
+        {
+          "title": "Muzli",
+          "url": "https://muz.li/",
+          "description": "A discovery feed for design inspiration, work, and news."
         }
       ]
     },
@@ -238,6 +283,51 @@
           "title": "花瓣",
           "url": "http://huaban.com/",
           "description": "Collect inspiration and save useful design assets."
+        },
+        {
+          "title": "Land-book",
+          "url": "https://land-book.com/",
+          "description": "A curated gallery of website and landing page design, updated daily."
+        },
+        {
+          "title": "Landingfolio",
+          "url": "https://www.landingfolio.com/",
+          "description": "Curated landing page and web component design inspiration."
+        },
+        {
+          "title": "One Page Love",
+          "url": "https://onepagelove.com/",
+          "description": "A gallery and resource site for one-page website design."
+        },
+        {
+          "title": "HTTPSTER",
+          "url": "https://httpster.net/",
+          "description": "A showcase of distinctive website design."
+        },
+        {
+          "title": "Minimal Gallery",
+          "url": "https://minimal.gallery/",
+          "description": "A curated gallery of minimal website design."
+        },
+        {
+          "title": "CSS Winner",
+          "url": "https://www.csswinner.com/",
+          "description": "Browse outstanding website design by style and color."
+        },
+        {
+          "title": "Recent",
+          "url": "https://recent.design/",
+          "description": "A continuously updated selection of contemporary web and product design."
+        },
+        {
+          "title": "Footer.design",
+          "url": "https://www.footer.design/",
+          "description": "A gallery focused on website footer design."
+        },
+        {
+          "title": "Navbar Gallery",
+          "url": "https://navbar.gallery/",
+          "description": "A gallery focused on website navigation design."
         }
       ]
     },
@@ -309,6 +399,56 @@
           "title": "Simpleline Icons",
           "url": "http://simplelineicons.com/",
           "description": "Simple line Icons pack"
+        },
+        {
+          "title": "Lucide",
+          "url": "https://lucide.dev/",
+          "description": "A clean and consistent open-source icon library."
+        },
+        {
+          "title": "Heroicons",
+          "url": "https://heroicons.com/",
+          "description": "Interface icons maintained by the Tailwind team."
+        },
+        {
+          "title": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "description": "A customizable open-source interface icon library."
+        },
+        {
+          "title": "Phosphor Icons",
+          "url": "https://phosphoricons.com/",
+          "description": "A flexible icon family with multiple weights."
+        },
+        {
+          "title": "SVG Repo",
+          "url": "https://www.svgrepo.com/",
+          "description": "Search and download free SVG icons and vectors."
+        },
+        {
+          "title": "Iconify",
+          "url": "https://iconify.design/",
+          "description": "A unified platform for a large collection of open-source icon sets."
+        },
+        {
+          "title": "Remix Icon",
+          "url": "https://remixicon.com/",
+          "description": "An open-source neutral icon library for product interfaces."
+        },
+        {
+          "title": "Feather Icons",
+          "url": "https://feathericons.com/",
+          "description": "Simple open-source icons in a linear style."
+        },
+        {
+          "title": "Bootstrap Icons",
+          "url": "https://icons.getbootstrap.com/",
+          "description": "The official open-source icon library from Bootstrap."
+        },
+        {
+          "title": "Noun Project",
+          "url": "https://thenounproject.com/",
+          "description": "A large library of noun and symbol icons."
         }
       ]
     },
@@ -335,6 +475,36 @@
           "title": "Instant Logo Search",
           "url": "http://instantlogosearch.com/",
           "description": "Search & download thousands of logos instantly"
+        },
+        {
+          "title": "Seeklogo",
+          "url": "https://seeklogo.com/",
+          "description": "Search and download vector and PNG brand logos."
+        },
+        {
+          "title": "LogoPond",
+          "url": "https://logopond.com/",
+          "description": "A showcase of logo, brand, and identity design."
+        },
+        {
+          "title": "LogoLounge",
+          "url": "https://www.logolounge.com/",
+          "description": "A logo design library with annual trend reports."
+        },
+        {
+          "title": "Brand New",
+          "url": "https://www.underconsideration.com/brandnew/",
+          "description": "Reviews of corporate rebrands and logo updates."
+        },
+        {
+          "title": "Logobook",
+          "url": "https://logobook.com/",
+          "description": "A searchable archive of logos and graphic marks."
+        },
+        {
+          "title": "Rebrand Gallery",
+          "url": "https://www.rebrand.gallery/",
+          "description": "A visual archive of brand refresh and rebrand case studies."
         }
       ]
     },
@@ -406,6 +576,16 @@
           "title": "素材中国",
           "url": "http://www.sccnn.com/",
           "description": "A free design asset sharing platform."
+        },
+        {
+          "title": "Vecteezy",
+          "url": "https://www.vecteezy.com/",
+          "description": "Vectors, photos, and video assets for design work."
+        },
+        {
+          "title": "Rawpixel",
+          "url": "https://www.rawpixel.com/",
+          "description": "A library of public domain images, vectors, and design assets."
         }
       ]
     },
@@ -462,6 +642,16 @@
           "title": "PrincipleRepo",
           "url": "http://principlerepo.com/",
           "description": "Free, High Quality Principle Resources"
+        },
+        {
+          "title": "Craftwork",
+          "url": "https://craftwork.design/",
+          "description": "Interface assets, illustrations, and design resources."
+        },
+        {
+          "title": "Untitled UI",
+          "url": "https://www.untitledui.com/",
+          "description": "A Figma UI kit and design system for product interfaces."
         }
       ]
     },
@@ -508,6 +698,21 @@
           "title": "Sketchcasts",
           "url": "https://www.sketchcasts.net/",
           "description": "Learn Sketch Train your design skills with a weekly video tutorial"
+        },
+        {
+          "title": "Sketch Plugins",
+          "url": "https://www.sketch.com/plugins/",
+          "description": "The official Sketch directory of plugins and integrations."
+        },
+        {
+          "title": "Sketch Docs",
+          "url": "https://www.sketch.com/docs/",
+          "description": "Official Sketch documentation and feature guides."
+        },
+        {
+          "title": "Sketch Developer",
+          "url": "https://developer.sketch.com/",
+          "description": "Official Sketch developer documentation for plugins and extensions."
         }
       ]
     },
@@ -589,6 +794,41 @@
           "title": "Abstract Fonts",
           "url": "http://www.abstractfonts.com/",
           "description": "Abstract Fonts (13,866 free fonts)"
+        },
+        {
+          "title": "Fontshare",
+          "url": "https://www.fontshare.com/",
+          "description": "A library of quality fonts free to use."
+        },
+        {
+          "title": "1001 Fonts",
+          "url": "https://www.1001fonts.com/",
+          "description": "A site for downloading free fonts."
+        },
+        {
+          "title": "FontSpace",
+          "url": "https://www.fontspace.com/",
+          "description": "A large library of downloadable fonts."
+        },
+        {
+          "title": "Typewolf",
+          "url": "https://www.typewolf.com/",
+          "description": "Examples of web typography and font pairings."
+        },
+        {
+          "title": "Fonts In Use",
+          "url": "https://fontsinuse.com/",
+          "description": "An archive of typefaces used in real design work."
+        },
+        {
+          "title": "Fontjoy",
+          "url": "https://fontjoy.com/",
+          "description": "A tool that generates font pairing combinations."
+        },
+        {
+          "title": "The League of Moveable Type",
+          "url": "https://www.theleagueofmoveabletype.com/",
+          "description": "A foundry of open-source typefaces."
         }
       ]
     },
@@ -630,6 +870,31 @@
           "title": "For Graphic TM",
           "url": "http://forgraphictm.com/",
           "description": "High Quality PSD Mockups for Graphic Designers."
+        },
+        {
+          "title": "MockUPhone",
+          "url": "https://mockuphone.com/",
+          "description": "Place screenshots into phone and device mockups."
+        },
+        {
+          "title": "Placeit",
+          "url": "https://placeit.net/",
+          "description": "Generate product, apparel, and device mockups online."
+        },
+        {
+          "title": "Shots",
+          "url": "https://shots.so/",
+          "description": "Create presentation mockups for screenshots and interfaces."
+        },
+        {
+          "title": "Previewed",
+          "url": "https://previewed.app/",
+          "description": "Create app and device presentation mockups online."
+        },
+        {
+          "title": "LS Graphics",
+          "url": "https://www.ls.graphics/",
+          "description": "High-quality mockups and design resources."
         }
       ]
     },
@@ -756,6 +1021,36 @@
           "title": "publicdomainarchive",
           "url": "http://publicdomainarchive.com/",
           "description": "New 100% Free Stock Photos. Every. Single. Week."
+        },
+        {
+          "title": "Pexels",
+          "url": "https://www.pexels.com/",
+          "description": "A library of free high-resolution photos and videos."
+        },
+        {
+          "title": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/",
+          "description": "Wikimedia's library of freely licensed images and media."
+        },
+        {
+          "title": "Shopify Stock Photos",
+          "url": "https://www.shopify.com/stock-photos",
+          "description": "Free stock photos provided by Shopify for commercial use."
+        },
+        {
+          "title": "Artvee",
+          "url": "https://www.artvee.com/",
+          "description": "A download library of public domain artworks."
+        },
+        {
+          "title": "500px",
+          "url": "https://500px.com/",
+          "description": "A platform for sharing and discovering photography."
+        },
+        {
+          "title": "Wallhaven",
+          "url": "https://wallhaven.cc/",
+          "description": "A library of high-resolution wallpapers and desktop backgrounds."
         }
       ]
     },
@@ -792,6 +1087,16 @@
           "title": "5百丁",
           "url": "http://ppt.500d.me/",
           "description": "A leading Chinese platform for shared PPT templates."
+        },
+        {
+          "title": "Slidesgo",
+          "url": "https://slidesgo.com/",
+          "description": "Free presentation and Google Slides templates."
+        },
+        {
+          "title": "SlideShare",
+          "url": "https://www.slideshare.net/",
+          "description": "A platform for sharing and browsing presentations."
         }
       ]
     },
@@ -833,6 +1138,36 @@
           "title": "Blender",
           "url": "https://www.blender.org/",
           "description": "Blender is the free and open source 3D creation suite."
+        },
+        {
+          "title": "Canva",
+          "url": "https://www.canva.com/",
+          "description": "An online tool for graphic design and visual content."
+        },
+        {
+          "title": "Photopea",
+          "url": "https://www.photopea.com/",
+          "description": "A browser image editor that can open PSD and similar files."
+        },
+        {
+          "title": "GIMP",
+          "url": "https://www.gimp.org/",
+          "description": "Free and open-source image editing software."
+        },
+        {
+          "title": "Inkscape",
+          "url": "https://inkscape.org/",
+          "description": "Free and open-source vector graphics software."
+        },
+        {
+          "title": "Krita",
+          "url": "https://krita.org/",
+          "description": "Open-source software for illustration and digital painting."
+        },
+        {
+          "title": "CorelDRAW",
+          "url": "https://www.coreldraw.com/",
+          "description": "Professional software for vector graphics and layout."
         }
       ]
     },
@@ -869,6 +1204,31 @@
           "title": "figma",
           "url": "https://www.figma.com/",
           "description": "Design, prototype, and gather feedback all in one place with Figma."
+        },
+        {
+          "title": "Penpot",
+          "url": "https://penpot.app/",
+          "description": "An open-source interface design and collaboration tool."
+        },
+        {
+          "title": "Axure",
+          "url": "https://www.axure.com/",
+          "description": "A tool for wireframes, prototypes, and interaction specs."
+        },
+        {
+          "title": "Balsamiq",
+          "url": "https://balsamiq.com/",
+          "description": "A tool for quickly drawing low-fidelity wireframes."
+        },
+        {
+          "title": "Mockplus",
+          "url": "https://www.mockplus.com/",
+          "description": "A tool for prototyping and team collaboration."
+        },
+        {
+          "title": "Pixso",
+          "url": "https://pixso.net/",
+          "description": "A collaborative interface design and prototyping tool."
         }
       ]
     },
@@ -900,6 +1260,36 @@
           "title": "ProtoPie",
           "url": "http://www.protopie.cn/",
           "description": "High-fidelity interactive prototype design."
+        },
+        {
+          "title": "Rive",
+          "url": "https://rive.app/",
+          "description": "A design tool for interactive interface animation."
+        },
+        {
+          "title": "LottieFiles",
+          "url": "https://lottiefiles.com/",
+          "description": "Find, edit, and share Lottie animations."
+        },
+        {
+          "title": "Jitter",
+          "url": "https://jitter.video/",
+          "description": "Make motion graphics and interface animation in the browser."
+        },
+        {
+          "title": "Spline",
+          "url": "https://spline.design/",
+          "description": "Create 3D interaction and motion in the browser."
+        },
+        {
+          "title": "ProtoPie",
+          "url": "https://www.protopie.io/",
+          "description": "The international site for high-fidelity interactive prototypes."
+        },
+        {
+          "title": "Origami Studio",
+          "url": "https://origami.design/",
+          "description": "A tool for interface prototypes and motion design."
         }
       ]
     },
@@ -981,6 +1371,41 @@
           "title": "vanschneider",
           "url": "http://www.vanschneider.com/colors",
           "description": "Color Claim was created in 2012 by Tobias van Schneider with the goal to collect & combine unique colors for my future projects."
+        },
+        {
+          "title": "Realtime Colors",
+          "url": "https://realtimecolors.com/",
+          "description": "Adjust color palettes while previewing a real interface."
+        },
+        {
+          "title": "Happy Hues",
+          "url": "https://www.happyhues.co/",
+          "description": "See color palettes applied to example pages."
+        },
+        {
+          "title": "ColorSpace",
+          "url": "https://mycolor.space/",
+          "description": "Generate matching palettes from a single color."
+        },
+        {
+          "title": "Paletton",
+          "url": "https://paletton.com/",
+          "description": "Design color schemes with a color wheel."
+        },
+        {
+          "title": "Nippon Colors",
+          "url": "https://nipponcolors.com/",
+          "description": "Look up traditional Japanese color names and values."
+        },
+        {
+          "title": "HTML Color Codes",
+          "url": "https://htmlcolorcodes.com/",
+          "description": "Look up HTML color codes and pick color schemes."
+        },
+        {
+          "title": "BrandColors",
+          "url": "https://brandcolors.net/",
+          "description": "A collection of official brand color palettes."
         }
       ]
     },
@@ -1037,6 +1462,31 @@
           "title": "西游-科学上网",
           "url": "https://xiyou4you.us/r/?s=13731627",
           "description": "A circumvention service described as more expensive but stable."
+        },
+        {
+          "title": "Squoosh",
+          "url": "https://squoosh.app/",
+          "description": "Compress and convert images in the browser."
+        },
+        {
+          "title": "iLoveIMG",
+          "url": "https://www.iloveimg.com/",
+          "description": "Compress, crop, and convert images online."
+        },
+        {
+          "title": "iLovePDF",
+          "url": "https://www.ilovepdf.com/",
+          "description": "Merge, compress, and convert PDF files online."
+        },
+        {
+          "title": "CloudConvert",
+          "url": "https://cloudconvert.com/",
+          "description": "Convert documents, images, and media formats online."
+        },
+        {
+          "title": "Vectorizer.AI",
+          "url": "https://www.vectorizer.ai/",
+          "description": "Convert bitmap images into editable vector graphics."
         }
       ]
     },
@@ -1073,6 +1523,26 @@
           "title": "mustsee",
           "url": "http://mustsee.earth/",
           "description": "Discover the world's most beautiful places at every opened tab."
+        },
+        {
+          "title": "Chrome Web Store",
+          "url": "https://chromewebstore.google.com/",
+          "description": "The official store for browsing and installing Chrome extensions."
+        },
+        {
+          "title": "ColorZilla",
+          "url": "https://www.colorzilla.com/",
+          "description": "A browser tool for picking and analyzing colors on web pages."
+        },
+        {
+          "title": "GoFullPage",
+          "url": "https://gofullpage.com/",
+          "description": "A browser extension for capturing full-page screenshots."
+        },
+        {
+          "title": "Loom",
+          "url": "https://www.loom.com/",
+          "description": "A tool for recording screen and explanation videos, with a browser extension."
         }
       ]
     },
@@ -1104,6 +1574,41 @@
           "title": "Photoshop Etiquette",
           "url": "https://photoshopetiquette.com/",
           "description": "A web design guide to Photoshop etiquette."
+        },
+        {
+          "title": "Material Design 3",
+          "url": "https://m3.material.io/",
+          "description": "Google's current Material Design guidelines."
+        },
+        {
+          "title": "Apple Human Interface Guidelines",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/",
+          "description": "Apple's current human interface design guidelines."
+        },
+        {
+          "title": "Fluent 2",
+          "url": "https://fluent2.microsoft.design/",
+          "description": "Microsoft's Fluent 2 design system."
+        },
+        {
+          "title": "Carbon Design System",
+          "url": "https://carbondesignsystem.com/",
+          "description": "IBM's open-source product design system."
+        },
+        {
+          "title": "Atlassian Design",
+          "url": "https://atlassian.design/",
+          "description": "Atlassian's product design system and guidelines."
+        },
+        {
+          "title": "Ant Design",
+          "url": "https://ant.design/",
+          "description": "Ant Group's enterprise design system."
+        },
+        {
+          "title": "Lightning Design System",
+          "url": "https://www.lightningdesignsystem.com/",
+          "description": "Salesforce's product design system."
         }
       ]
     },
@@ -1135,6 +1640,21 @@
           "title": "Youtube",
           "url": "https://www.youtube.com/",
           "description": "The world's largest learning and sharing platform."
+        },
+        {
+          "title": "Coursera",
+          "url": "https://www.coursera.org/",
+          "description": "Online courses, including design and creative topics."
+        },
+        {
+          "title": "Domestika",
+          "url": "https://www.domestika.org/",
+          "description": "An online course platform for creative design."
+        },
+        {
+          "title": "School of Motion",
+          "url": "https://www.schoolofmotion.com/",
+          "description": "Courses on motion graphics and motion design."
         }
       ]
     },
@@ -1156,6 +1676,31 @@
           "title": "Medium",
           "url": "https://medium.com/",
           "description": "Read, write and share stories that matter"
+        },
+        {
+          "title": "Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/",
+          "description": "Design articles for designers and frontend developers."
+        },
+        {
+          "title": "A List Apart",
+          "url": "https://alistapart.com/",
+          "description": "Articles on web design, content, and experience."
+        },
+        {
+          "title": "Creative Bloq",
+          "url": "https://www.creativebloq.com/",
+          "description": "Articles on design, illustration, and the creative industry."
+        },
+        {
+          "title": "Designboom",
+          "url": "https://www.designboom.com/",
+          "description": "Articles on architecture, products, and visual design."
+        },
+        {
+          "title": "Sidebar",
+          "url": "https://sidebar.io/",
+          "description": "A daily selection of design and product articles."
         }
       ]
     },
@@ -1177,6 +1722,26 @@
           "title": "异能电台",
           "url": "https://www.yineng.fm",
           "description": "Stories from designers around the world."
+        },
+        {
+          "title": "Design Details",
+          "url": "https://designdetails.fm/",
+          "description": "A podcast about product design and interface details."
+        },
+        {
+          "title": "Design Better",
+          "url": "https://designbetter.com/",
+          "description": "A podcast, newsletter, and learning resource for designers."
+        },
+        {
+          "title": "UX Podcast",
+          "url": "https://uxpodcast.com/",
+          "description": "A podcast about user experience and digital design."
+        },
+        {
+          "title": "99% Invisible",
+          "url": "https://99percentinvisible.org/",
+          "description": "A podcast about design and the stories behind everyday things."
         }
       ]
     },
@@ -1213,6 +1778,16 @@
           "title": "UX Ren",
           "url": "http://uxren.cn/",
           "description": "A professional community for user experience practitioners."
+        },
+        {
+          "title": "IxDF",
+          "url": "https://ixdf.org/",
+          "description": "Courses and UX resources from the Interaction Design Foundation."
+        },
+        {
+          "title": "Laws of UX",
+          "url": "https://lawsofux.com/",
+          "description": "A reference of widely used user experience principles."
         }
       ]
     },
@@ -1299,6 +1874,16 @@
           "title": "携程设计委员会",
           "url": "http://ued.ctrip.com/",
           "description": "Ctrip Design Committee."
+        },
+        {
+          "title": "Microsoft Design",
+          "url": "https://microsoft.design/",
+          "description": "The official site of Microsoft's design team."
+        },
+        {
+          "title": "Shopify Design",
+          "url": "https://shopify.design/",
+          "description": "The official site of Shopify's design team."
         }
       ]
     }

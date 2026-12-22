@@ -80,6 +80,81 @@
           "title": "电鸭社区",
           "url": "https://eleduck.com/",
           "description": "国内最早的远程工作社区，也是互联网工作者们的聚集地，非常适合设计开发小伙伴关注"
+        },
+        {
+          "title": "爱范儿",
+          "url": "https://www.ifanr.com/",
+          "description": "关注消费科技与创新产品的中文科技媒体"
+        },
+        {
+          "title": "虎嗅",
+          "url": "https://www.huxiu.com/",
+          "description": "面向商业与科技读者的中文资讯社区"
+        },
+        {
+          "title": "钛媒体",
+          "url": "https://www.tmtpost.com/",
+          "description": "科技、商业与创投资讯平台"
+        },
+        {
+          "title": "品玩",
+          "url": "https://www.pingwest.com/",
+          "description": "关注科技产品与创新公司的中文媒体"
+        },
+        {
+          "title": "IT之家",
+          "url": "https://www.ithome.com/",
+          "description": "覆盖数码、软件与互联网新闻的科技媒体"
+        },
+        {
+          "title": "掘金",
+          "url": "https://juejin.cn/",
+          "description": "开发者与设计师交流技术文章的社区"
+        },
+        {
+          "title": "InfoQ 中文站",
+          "url": "https://www.infoq.cn/",
+          "description": "面向软件与产品从业者的技术资讯社区"
+        },
+        {
+          "title": "V2EX",
+          "url": "https://www.v2ex.com/",
+          "description": "创意工作者与开发者讨论技术和产品的社区"
+        },
+        {
+          "title": "广告门",
+          "url": "https://www.adquan.com/",
+          "description": "广告营销与品牌创意资讯平台"
+        },
+        {
+          "title": "SocialBeta",
+          "url": "https://www.socialbeta.com/",
+          "description": "关注营销案例与创意内容的媒体"
+        },
+        {
+          "title": "TechCrunch",
+          "url": "https://techcrunch.com/",
+          "description": "报道创业公司与科技产业的国际科技媒体"
+        },
+        {
+          "title": "The Verge",
+          "url": "https://www.theverge.com/",
+          "description": "报道科技、产品与数字文化的国际媒体"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/",
+          "description": "关注科技、设计与未来趋势的国际杂志"
+        },
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/",
+          "description": "创业者与技术社区的新闻聚合站"
+        },
+        {
+          "title": "InfoQ",
+          "url": "https://www.infoq.com/",
+          "description": "面向软件从业者的国际技术资讯站"
         }
       ]
     },
@@ -116,6 +191,21 @@
           "title": "小众软件",
           "url": "https://faxian.appinn.com/",
           "description": "在这里发现更多有趣的应用"
+        },
+        {
+          "title": "小众软件",
+          "url": "https://www.appinn.com/",
+          "description": "分享实用软件与有趣应用的中文站点"
+        },
+        {
+          "title": "异次元软件世界",
+          "url": "https://www.iplaysoft.com/",
+          "description": "介绍软件、应用与数字工具的中文站点"
+        },
+        {
+          "title": "BetaList",
+          "url": "https://betalist.com/",
+          "description": "发现即将上线的创业产品"
         }
       ]
     },
@@ -157,6 +247,21 @@
           "title": "UI中国",
           "url": "http://www.ui.cn/",
           "description": "图形交互与界面设计交流、作品展示、学习平台。"
+        },
+        {
+          "title": "UI Garage",
+          "url": "https://uigarage.net/",
+          "description": "按模式整理的移动端与网页界面灵感库"
+        },
+        {
+          "title": "Refero",
+          "url": "https://refero.design/",
+          "description": "收录真实产品界面与流程截图的设计参考站"
+        },
+        {
+          "title": "Muzli",
+          "url": "https://muz.li/",
+          "description": "聚合设计灵感、作品与资讯的发现站"
         }
       ]
     },
@@ -243,6 +348,51 @@
           "title": "花瓣",
           "url": "http://huaban.com/",
           "description": "收集灵感,保存有用的素材"
+        },
+        {
+          "title": "Land-book",
+          "url": "https://land-book.com/",
+          "description": "每日更新的精选网页与落地页设计画廊"
+        },
+        {
+          "title": "Landingfolio",
+          "url": "https://www.landingfolio.com/",
+          "description": "精选落地页与网页组件设计灵感"
+        },
+        {
+          "title": "One Page Love",
+          "url": "https://onepagelove.com/",
+          "description": "单页网站设计画廊与模板资源"
+        },
+        {
+          "title": "HTTPSTER",
+          "url": "https://httpster.net/",
+          "description": "展示有个性的网页设计作品"
+        },
+        {
+          "title": "Minimal Gallery",
+          "url": "https://minimal.gallery/",
+          "description": "以简洁风格为主的网页设计精选"
+        },
+        {
+          "title": "CSS Winner",
+          "url": "https://www.csswinner.com/",
+          "description": "按风格与色彩浏览优秀网页设计"
+        },
+        {
+          "title": "Recent",
+          "url": "https://recent.design/",
+          "description": "持续更新的当代网页与产品设计精选"
+        },
+        {
+          "title": "Footer.design",
+          "url": "https://www.footer.design/",
+          "description": "专门收集网页页脚设计的灵感库"
+        },
+        {
+          "title": "Navbar Gallery",
+          "url": "https://navbar.gallery/",
+          "description": "专门收集网站导航栏设计的灵感库"
         }
       ]
     },
@@ -314,6 +464,61 @@
           "title": "Simpleline Icons",
           "url": "http://simplelineicons.com/",
           "description": "Simple line Icons pack"
+        },
+        {
+          "title": "Lucide",
+          "url": "https://lucide.dev/",
+          "description": "简洁一致的开源图标库"
+        },
+        {
+          "title": "Heroicons",
+          "url": "https://heroicons.com/",
+          "description": "由 Tailwind 团队维护的界面图标"
+        },
+        {
+          "title": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "description": "可定制的开源界面图标库"
+        },
+        {
+          "title": "Phosphor Icons",
+          "url": "https://phosphoricons.com/",
+          "description": "多字重的灵活界面图标家族"
+        },
+        {
+          "title": "SVG Repo",
+          "url": "https://www.svgrepo.com/",
+          "description": "可搜索下载的免费 SVG 图标与矢量图"
+        },
+        {
+          "title": "Iconify",
+          "url": "https://iconify.design/",
+          "description": "汇集大量开源图标集的统一图标平台"
+        },
+        {
+          "title": "Remix Icon",
+          "url": "https://remixicon.com/",
+          "description": "面向产品界面的开源中性图标库"
+        },
+        {
+          "title": "Feather Icons",
+          "url": "https://feathericons.com/",
+          "description": "简洁线性风格的开源图标"
+        },
+        {
+          "title": "Bootstrap Icons",
+          "url": "https://icons.getbootstrap.com/",
+          "description": "Bootstrap 官方维护的开源图标库"
+        },
+        {
+          "title": "Noun Project",
+          "url": "https://thenounproject.com/",
+          "description": "收录大量名词与符号图标的图标库"
+        },
+        {
+          "title": "IconPark",
+          "url": "https://iconpark.oceanengine.com/",
+          "description": "字节跳动出品的开源图标库"
         }
       ]
     },
@@ -340,6 +545,46 @@
           "title": "Instant Logo Search",
           "url": "http://instantlogosearch.com/",
           "description": "Search & download thousands of logos instantly"
+        },
+        {
+          "title": "Seeklogo",
+          "url": "https://seeklogo.com/",
+          "description": "搜索并下载品牌矢量标志与 PNG 标志"
+        },
+        {
+          "title": "LogoPond",
+          "url": "https://logopond.com/",
+          "description": "展示标志、品牌与形象设计作品的灵感站"
+        },
+        {
+          "title": "LogoLounge",
+          "url": "https://www.logolounge.com/",
+          "description": "标志设计作品库与年度趋势报告"
+        },
+        {
+          "title": "Brand New",
+          "url": "https://www.underconsideration.com/brandnew/",
+          "description": "评论企业品牌重塑与标志更新的设计站点"
+        },
+        {
+          "title": "Logobook",
+          "url": "https://logobook.com/",
+          "description": "可检索的标志与图形符号档案"
+        },
+        {
+          "title": "Rebrand Gallery",
+          "url": "https://www.rebrand.gallery/",
+          "description": "收集品牌重塑案例的视觉资料库"
+        },
+        {
+          "title": "标志情报局",
+          "url": "https://www.logonews.cn/",
+          "description": "报道全球标志更新与品牌设计资讯"
+        },
+        {
+          "title": "标小智",
+          "url": "https://www.logosc.cn/",
+          "description": "在线生成标志与基础品牌视觉的中文工具"
         }
       ]
     },
@@ -416,6 +661,41 @@
           "title": "freepik",
           "url": "https://www.freepik.com/",
           "description": "More than a million free vectors, PSD, photos and free icons."
+        },
+        {
+          "title": "Vecteezy",
+          "url": "https://www.vecteezy.com/",
+          "description": "提供矢量图、照片与视频素材"
+        },
+        {
+          "title": "Rawpixel",
+          "url": "https://www.rawpixel.com/",
+          "description": "公共领域图片、矢量与设计素材库"
+        },
+        {
+          "title": "觅知网",
+          "url": "https://www.51miz.com/",
+          "description": "提供设计模板、元素与办公素材下载"
+        },
+        {
+          "title": "摄图网",
+          "url": "https://699pic.com/",
+          "description": "提供图片、视频与设计模板素材"
+        },
+        {
+          "title": "包图网",
+          "url": "https://www.ibaotu.com/",
+          "description": "面向设计与办公场景的素材下载站"
+        },
+        {
+          "title": "站酷海洛",
+          "url": "https://www.hellorf.com/",
+          "description": "站酷旗下的正版图片与创意素材平台"
+        },
+        {
+          "title": "素材公社",
+          "url": "https://www.tooopen.com/",
+          "description": "提供设计素材、模板与图片资源"
         }
       ]
     },
@@ -477,6 +757,16 @@
           "title": "Designmodo",
           "url": "https://designmodo.com/",
           "description": "Web Design Blog and Shop"
+        },
+        {
+          "title": "Craftwork",
+          "url": "https://craftwork.design/",
+          "description": "提供界面素材、插画与设计资源"
+        },
+        {
+          "title": "Untitled UI",
+          "url": "https://www.untitledui.com/",
+          "description": "面向 Figma 的界面组件库与设计系统"
         }
       ]
     },
@@ -523,6 +813,21 @@
           "title": "Sketchcasts",
           "url": "https://www.sketchcasts.net/",
           "description": "Learn Sketch Train your design skills with a weekly video tutorial"
+        },
+        {
+          "title": "Sketch 插件",
+          "url": "https://www.sketch.com/plugins/",
+          "description": "Sketch 官方插件与集成目录"
+        },
+        {
+          "title": "Sketch 文档",
+          "url": "https://www.sketch.com/docs/",
+          "description": "Sketch 官方使用文档与功能说明"
+        },
+        {
+          "title": "Sketch Developer",
+          "url": "https://developer.sketch.com/",
+          "description": "Sketch 官方开发者文档与插件开发说明"
         }
       ]
     },
@@ -604,6 +909,66 @@
           "title": "Abstract Fonts",
           "url": "http://www.abstractfonts.com/",
           "description": "Abstract Fonts (13,866 free fonts)"
+        },
+        {
+          "title": "Fontshare",
+          "url": "https://www.fontshare.com/",
+          "description": "可免费使用的高质量字体库"
+        },
+        {
+          "title": "1001 Fonts",
+          "url": "https://www.1001fonts.com/",
+          "description": "提供免费字体下载的字体站"
+        },
+        {
+          "title": "FontSpace",
+          "url": "https://www.fontspace.com/",
+          "description": "收录大量可下载字体的字体库"
+        },
+        {
+          "title": "Typewolf",
+          "url": "https://www.typewolf.com/",
+          "description": "展示网页字体搭配与字体使用案例"
+        },
+        {
+          "title": "Fonts In Use",
+          "url": "https://fontsinuse.com/",
+          "description": "记录字体在真实设计中的应用案例"
+        },
+        {
+          "title": "Fontjoy",
+          "url": "https://fontjoy.com/",
+          "description": "自动生成字体搭配方案的工具"
+        },
+        {
+          "title": "The League of Moveable Type",
+          "url": "https://www.theleagueofmoveabletype.com/",
+          "description": "提供开源字体的字体厂牌"
+        },
+        {
+          "title": "字由",
+          "url": "https://www.hellofont.cn/",
+          "description": "面向设计师的字体管理与商用授权工具"
+        },
+        {
+          "title": "猫啃网",
+          "url": "https://www.maoken.com/",
+          "description": "分享免费商用中文字体的字体站"
+        },
+        {
+          "title": "求字体",
+          "url": "https://www.qiuziti.com/",
+          "description": "按图片或名称查找字体的中文工具"
+        },
+        {
+          "title": "字客网",
+          "url": "https://www.fontke.com/",
+          "description": "提供字体下载、字体查询与字体资讯"
+        },
+        {
+          "title": "The Type",
+          "url": "https://www.thetype.com/",
+          "description": "关注字体、排印与文字设计的中文站点"
         }
       ]
     },
@@ -645,6 +1010,31 @@
           "title": "For Graphic TM",
           "url": "http://forgraphictm.com/",
           "description": "High Quality PSD Mockups for Graphic Designers."
+        },
+        {
+          "title": "MockUPhone",
+          "url": "https://mockuphone.com/",
+          "description": "把截图放进手机与设备样机"
+        },
+        {
+          "title": "Placeit",
+          "url": "https://placeit.net/",
+          "description": "在线生成产品、服装与设备样机"
+        },
+        {
+          "title": "Shots",
+          "url": "https://shots.so/",
+          "description": "为截图和界面制作展示样机"
+        },
+        {
+          "title": "Previewed",
+          "url": "https://previewed.app/",
+          "description": "在线制作应用与设备展示样机"
+        },
+        {
+          "title": "LS Graphics",
+          "url": "https://www.ls.graphics/",
+          "description": "提供高质量样机与设计资源"
         }
       ]
     },
@@ -771,6 +1161,41 @@
           "title": "publicdomainarchive",
           "url": "http://publicdomainarchive.com/",
           "description": "New 100% Free Stock Photos. Every. Single. Week."
+        },
+        {
+          "title": "Pexels",
+          "url": "https://www.pexels.com/",
+          "description": "可免费使用的高清照片与视频图库"
+        },
+        {
+          "title": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/",
+          "description": "维基媒体的自由版权图片与媒体库"
+        },
+        {
+          "title": "Shopify Stock Photos",
+          "url": "https://www.shopify.com/stock-photos",
+          "description": "Shopify 提供的免费商用图片"
+        },
+        {
+          "title": "Artvee",
+          "url": "https://www.artvee.com/",
+          "description": "可下载的公共领域艺术作品图库"
+        },
+        {
+          "title": "500px",
+          "url": "https://500px.com/",
+          "description": "摄影师作品分享与发现平台"
+        },
+        {
+          "title": "Wallhaven",
+          "url": "https://wallhaven.cc/",
+          "description": "高清壁纸与桌面背景图库"
+        },
+        {
+          "title": "图虫",
+          "url": "https://www.tuchong.com/",
+          "description": "摄影师作品分享与图片社区"
         }
       ]
     },
@@ -807,6 +1232,31 @@
           "title": "5百丁",
           "url": "http://ppt.500d.me/",
           "description": "中国领先的PPT模板共享平台"
+        },
+        {
+          "title": "第一PPT",
+          "url": "https://www.1ppt.com/",
+          "description": "提供 PPT 模板、图表与课件资源"
+        },
+        {
+          "title": "熊猫办公",
+          "url": "https://www.tukuppt.com/",
+          "description": "提供 PPT、Word 与设计模板下载"
+        },
+        {
+          "title": "iSlide",
+          "url": "https://www.islide.cc/",
+          "description": "PowerPoint 插件与演示模板资源"
+        },
+        {
+          "title": "Slidesgo",
+          "url": "https://slidesgo.com/",
+          "description": "免费演示文稿与谷歌幻灯片模板"
+        },
+        {
+          "title": "SlideShare",
+          "url": "https://www.slideshare.net/",
+          "description": "分享和浏览演示文稿的平台"
         }
       ]
     },
@@ -848,6 +1298,41 @@
           "title": "Blender",
           "url": "https://www.blender.org/",
           "description": "Blender is the free and open source 3D creation suite."
+        },
+        {
+          "title": "Canva",
+          "url": "https://www.canva.com/",
+          "description": "在线平面设计与视觉内容制作工具"
+        },
+        {
+          "title": "Photopea",
+          "url": "https://www.photopea.com/",
+          "description": "可在浏览器中编辑 PSD 等文件的图像工具"
+        },
+        {
+          "title": "GIMP",
+          "url": "https://www.gimp.org/",
+          "description": "免费开源的图像编辑软件"
+        },
+        {
+          "title": "Inkscape",
+          "url": "https://inkscape.org/",
+          "description": "免费开源的矢量图形编辑软件"
+        },
+        {
+          "title": "Krita",
+          "url": "https://krita.org/",
+          "description": "面向插画与数字绘画的开源软件"
+        },
+        {
+          "title": "CorelDRAW",
+          "url": "https://www.coreldraw.com/",
+          "description": "专业矢量图形与版面设计软件"
+        },
+        {
+          "title": "可画",
+          "url": "https://www.canva.cn/",
+          "description": "面向中文用户的在线设计与模板平台"
         }
       ]
     },
@@ -884,6 +1369,56 @@
           "title": "figma",
           "url": "https://www.figma.com/",
           "description": "Design, prototype, and gather feedback all in one place with Figma."
+        },
+        {
+          "title": "Penpot",
+          "url": "https://penpot.app/",
+          "description": "开源的界面设计与协作工具"
+        },
+        {
+          "title": "Axure",
+          "url": "https://www.axure.com/",
+          "description": "用于线框、原型与交互说明的设计工具"
+        },
+        {
+          "title": "Balsamiq",
+          "url": "https://balsamiq.com/",
+          "description": "快速绘制低保真线框图的工具"
+        },
+        {
+          "title": "Mockplus",
+          "url": "https://www.mockplus.com/",
+          "description": "用于原型设计与团队协作的工具"
+        },
+        {
+          "title": "Pixso",
+          "url": "https://pixso.net/",
+          "description": "支持协作的界面设计与原型工具"
+        },
+        {
+          "title": "即时设计",
+          "url": "https://js.design/",
+          "description": "国产在线界面设计与协作工具"
+        },
+        {
+          "title": "MasterGo",
+          "url": "https://mastergo.com/",
+          "description": "面向团队的在线界面设计协作平台"
+        },
+        {
+          "title": "Pixso 中文站",
+          "url": "https://pixso.cn/",
+          "description": "Pixso 面向中文用户的界面设计入口"
+        },
+        {
+          "title": "墨刀",
+          "url": "https://modao.cc/",
+          "description": "在线原型设计与产品协作工具"
+        },
+        {
+          "title": "摹客",
+          "url": "https://www.mockplus.cn/",
+          "description": "摹客面向中文用户的原型与设计协作入口"
         }
       ]
     },
@@ -915,6 +1450,36 @@
           "title": "ProtoPie",
           "url": "http://www.protopie.cn/",
           "description": "高保真交互原型设计"
+        },
+        {
+          "title": "Rive",
+          "url": "https://rive.app/",
+          "description": "制作可交互界面动画的设计工具"
+        },
+        {
+          "title": "LottieFiles",
+          "url": "https://lottiefiles.com/",
+          "description": "查找、编辑和分享 Lottie 动画"
+        },
+        {
+          "title": "Jitter",
+          "url": "https://jitter.video/",
+          "description": "在浏览器中制作动效与界面动画"
+        },
+        {
+          "title": "Spline",
+          "url": "https://spline.design/",
+          "description": "在浏览器中制作三维交互与动效"
+        },
+        {
+          "title": "ProtoPie",
+          "url": "https://www.protopie.io/",
+          "description": "制作高保真交互原型的国际官网"
+        },
+        {
+          "title": "Origami Studio",
+          "url": "https://origami.design/",
+          "description": "用于界面原型与动效设计的工具"
         }
       ]
     },
@@ -996,6 +1561,51 @@
           "title": "vanschneider",
           "url": "http://www.vanschneider.com/colors",
           "description": "Color Claim was created in 2012 by Tobias van Schneider with the goal to collect & combine unique colors for my future projects."
+        },
+        {
+          "title": "Realtime Colors",
+          "url": "https://realtimecolors.com/",
+          "description": "在真实界面预览中调整配色"
+        },
+        {
+          "title": "Happy Hues",
+          "url": "https://www.happyhues.co/",
+          "description": "在示例页面中查看配色效果"
+        },
+        {
+          "title": "ColorSpace",
+          "url": "https://mycolor.space/",
+          "description": "根据一个颜色生成配套色板"
+        },
+        {
+          "title": "Paletton",
+          "url": "https://paletton.com/",
+          "description": "基于色轮设计配色方案"
+        },
+        {
+          "title": "Nippon Colors",
+          "url": "https://nipponcolors.com/",
+          "description": "查阅日本传统色名称与色值"
+        },
+        {
+          "title": "HTML Color Codes",
+          "url": "https://htmlcolorcodes.com/",
+          "description": "查询 HTML 色值并挑选配色"
+        },
+        {
+          "title": "BrandColors",
+          "url": "https://brandcolors.net/",
+          "description": "收集知名品牌的官方配色"
+        },
+        {
+          "title": "中国色",
+          "url": "https://www.zhongguose.com/",
+          "description": "查阅中国传统颜色名称与色值"
+        },
+        {
+          "title": "优设配色",
+          "url": "https://hao.uisdc.com/color/",
+          "description": "优设提供的中国传统色彩与配色导航"
         }
       ]
     },
@@ -1052,6 +1662,36 @@
           "title": "西游-科学上网",
           "url": "https://xiyou4you.us/r/?s=13731627",
           "description": "优秀的科学上网（略贵，但是贼稳，点击注册领取优惠券）"
+        },
+        {
+          "title": "Squoosh",
+          "url": "https://squoosh.app/",
+          "description": "在浏览器中压缩和转换图片"
+        },
+        {
+          "title": "iLoveIMG",
+          "url": "https://www.iloveimg.com/",
+          "description": "在线压缩、裁剪和转换图片"
+        },
+        {
+          "title": "iLovePDF",
+          "url": "https://www.ilovepdf.com/",
+          "description": "在线合并、压缩和转换 PDF"
+        },
+        {
+          "title": "CloudConvert",
+          "url": "https://cloudconvert.com/",
+          "description": "在线转换文档、图片与多媒体格式"
+        },
+        {
+          "title": "Vectorizer.AI",
+          "url": "https://www.vectorizer.ai/",
+          "description": "把位图转换成可编辑矢量图"
+        },
+        {
+          "title": "草料二维码",
+          "url": "https://cli.im/",
+          "description": "生成和管理二维码的中文在线工具"
         }
       ]
     },
@@ -1088,6 +1728,26 @@
           "title": "mustsee",
           "url": "http://mustsee.earth/",
           "description": "Discover the world's most beautiful places at every opened tab."
+        },
+        {
+          "title": "Chrome 网上应用店",
+          "url": "https://chromewebstore.google.com/",
+          "description": "浏览和安装 Chrome 扩展的官方商店"
+        },
+        {
+          "title": "ColorZilla",
+          "url": "https://www.colorzilla.com/",
+          "description": "在网页上取色并分析颜色的浏览器工具"
+        },
+        {
+          "title": "GoFullPage",
+          "url": "https://gofullpage.com/",
+          "description": "截取完整网页长图的浏览器扩展"
+        },
+        {
+          "title": "Loom",
+          "url": "https://www.loom.com/",
+          "description": "录制屏幕与讲解视频的工具，提供浏览器扩展"
         }
       ]
     },
@@ -1119,6 +1779,66 @@
           "title": "Photoshop Etiquette",
           "url": "https://photoshopetiquette.com/",
           "description": "PS礼仪-WEB设计指南"
+        },
+        {
+          "title": "Material Design 3",
+          "url": "https://m3.material.io/",
+          "description": "Google 现行的 Material Design 设计规范"
+        },
+        {
+          "title": "Apple Human Interface Guidelines",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/",
+          "description": "Apple 现行的人机界面设计规范"
+        },
+        {
+          "title": "Fluent 2",
+          "url": "https://fluent2.microsoft.design/",
+          "description": "Microsoft 的 Fluent 2 设计体系"
+        },
+        {
+          "title": "Carbon Design System",
+          "url": "https://carbondesignsystem.com/",
+          "description": "IBM 的开源产品设计系统"
+        },
+        {
+          "title": "Atlassian Design",
+          "url": "https://atlassian.design/",
+          "description": "Atlassian 的产品设计体系与规范"
+        },
+        {
+          "title": "Ant Design",
+          "url": "https://ant.design/",
+          "description": "蚂蚁集团的企业级设计体系"
+        },
+        {
+          "title": "Lightning Design System",
+          "url": "https://www.lightningdesignsystem.com/",
+          "description": "Salesforce 的产品设计系统"
+        },
+        {
+          "title": "Arco Design",
+          "url": "https://arco.design/",
+          "description": "字节跳动的企业级设计体系"
+        },
+        {
+          "title": "Semi Design",
+          "url": "https://semi.design/",
+          "description": "抖音团队维护的设计系统"
+        },
+        {
+          "title": "TDesign",
+          "url": "https://tdesign.tencent.com/",
+          "description": "腾讯的企业级设计体系"
+        },
+        {
+          "title": "Element",
+          "url": "https://element.eleme.cn/",
+          "description": "饿了么前端的桌面端组件与设计规范"
+        },
+        {
+          "title": "美团设计体系",
+          "url": "https://mtd.meituan.com/",
+          "description": "美团的设计体系与设计资产入口"
         }
       ]
     },
@@ -1150,6 +1870,41 @@
           "title": "Youtube",
           "url": "https://www.youtube.com/",
           "description": "全球最大的学习分享平台"
+        },
+        {
+          "title": "哔哩哔哩",
+          "url": "https://www.bilibili.com/",
+          "description": "可搜索设计软件与创意课程的视频平台"
+        },
+        {
+          "title": "我要自学网",
+          "url": "https://www.51zxw.net/",
+          "description": "提供平面、影视与设计软件视频教程"
+        },
+        {
+          "title": "C4D.cn",
+          "url": "https://www.c4d.cn/",
+          "description": "Cinema 4D 中文教程与学习资源"
+        },
+        {
+          "title": "翼狐网",
+          "url": "https://www.yiihuu.com/",
+          "description": "设计、绘画与影视后期视频课程平台"
+        },
+        {
+          "title": "Coursera",
+          "url": "https://www.coursera.org/",
+          "description": "提供设计与创意相关在线课程"
+        },
+        {
+          "title": "Domestika",
+          "url": "https://www.domestika.org/",
+          "description": "创意设计类在线课程平台"
+        },
+        {
+          "title": "School of Motion",
+          "url": "https://www.schoolofmotion.com/",
+          "description": "动态图形与动效设计课程平台"
         }
       ]
     },
@@ -1171,6 +1926,41 @@
           "title": "Medium",
           "url": "https://medium.com/",
           "description": "Read, write and share stories that matter"
+        },
+        {
+          "title": "Smashing Magazine",
+          "url": "https://www.smashingmagazine.com/",
+          "description": "面向设计师与前端的设计文章"
+        },
+        {
+          "title": "A List Apart",
+          "url": "https://alistapart.com/",
+          "description": "关于网页设计、内容与体验的文章"
+        },
+        {
+          "title": "Creative Bloq",
+          "url": "https://www.creativebloq.com/",
+          "description": "设计、插画与创意产业资讯文章"
+        },
+        {
+          "title": "Designboom",
+          "url": "https://www.designboom.com/",
+          "description": "建筑、产品与视觉设计文章"
+        },
+        {
+          "title": "Sidebar",
+          "url": "https://sidebar.io/",
+          "description": "每日精选设计与产品相关文章"
+        },
+        {
+          "title": "设计达人",
+          "url": "https://www.shejidaren.com/",
+          "description": "分享设计教程、素材与创意文章"
+        },
+        {
+          "title": "TOPYS",
+          "url": "https://www.topys.cn/",
+          "description": "关注创意作品与设计灵感的中文媒体"
         }
       ]
     },
@@ -1192,6 +1982,31 @@
           "title": "异能电台",
           "url": "https://www.yineng.fm",
           "description": "将全宇宙设计师的故事讲给你听。"
+        },
+        {
+          "title": "Design Details",
+          "url": "https://designdetails.fm/",
+          "description": "讨论产品设计与界面细节的播客"
+        },
+        {
+          "title": "Design Better",
+          "url": "https://designbetter.com/",
+          "description": "面向设计师的播客、通讯与学习内容"
+        },
+        {
+          "title": "UX Podcast",
+          "url": "https://uxpodcast.com/",
+          "description": "讨论用户体验与数字设计的播客"
+        },
+        {
+          "title": "99% Invisible",
+          "url": "https://99percentinvisible.org/",
+          "description": "讲述设计与日常事物背后故事的播客"
+        },
+        {
+          "title": "字谈字畅",
+          "url": "https://www.thetype.com/typechat/",
+          "description": "The Type 出品的华语字体与排印播客"
         }
       ]
     },
@@ -1233,6 +2048,21 @@
           "title": "咕噜素材",
           "url": "https://www.gulusucai.com/",
           "description": "质量很高的设计素材网站（良心推荐）"
+        },
+        {
+          "title": "IxDF",
+          "url": "https://ixdf.org/",
+          "description": "交互设计基金会的课程与用户体验资料"
+        },
+        {
+          "title": "Laws of UX",
+          "url": "https://lawsofux.com/",
+          "description": "整理常用用户体验原则的参考站"
+        },
+        {
+          "title": "UCDChina",
+          "url": "http://www.ucdchina.com/",
+          "description": "关注以用户为中心设计的中文社区"
         }
       ]
     },
@@ -1319,6 +2149,16 @@
           "title": "携程设计委员会",
           "url": "http://ued.ctrip.com/",
           "description": "携程设计委员会-Ctrip Design Committee"
+        },
+        {
+          "title": "Microsoft Design",
+          "url": "https://microsoft.design/",
+          "description": "微软设计团队的官方站点"
+        },
+        {
+          "title": "Shopify Design",
+          "url": "https://shopify.design/",
+          "description": "Shopify 设计团队的官方站点"
         }
       ]
     }
