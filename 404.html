@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>页面不存在 · 极风导航</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml" id="nf-icon">
+  <link rel="stylesheet" href="assets/css/site.css" id="nf-style">
+  <script>
+    (function () {
+      function candidates() {
+        var segs = location.pathname.split("/");
+        var list = [];
+        for (var i = segs.length; i >= 0; i--) {
+          var prefix = segs.slice(0, i).join("/");
+          if (prefix.slice(-1) !== "/") prefix += "/";
+          if (list.indexOf(prefix) === -1) list.push(prefix);
+        }
+        if (list.indexOf("/") === -1) list.push("/");
+        return list;
+      }
+
+      function pickLang(root) {
+        var path = location.pathname || "";
+        var saved = "";
+        try { saved = localStorage.getItem("jifeng-lang") || ""; } catch (e) {}
+        var language = (navigator.language || navigator.browserLanguage || "").toLowerCase();
+        if (path.indexOf(root + "zh/") === 0 || path.indexOf(root + "cn/") === 0) return "zh";
+        if (path.indexOf(root + "en/") === 0) return "en";
+        if (saved === "zh" || saved === "en") return saved;
+        if (language.indexOf("zh") > -1) return "zh";
+        return "en";
+      }
+
+      function apply(root) {
+        var lang = pickLang(root);
+        var home = root + (lang === "zh" ? "zh/" : "en/");
+        document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+        document.getElementById("nf-icon").href = root + "assets/mark.svg";
+        document.getElementById("nf-style").href = root + "assets/css/site.css";
+        document.getElementById("nf-brand").href = home;
+        document.getElementById("nf-mark").src = root + "assets/mark.svg";
+        document.getElementById("nf-title").textContent = lang === "zh" ? "页面不存在" : "Page not found";
+        document.getElementById("nf-detail").textContent = lang === "zh"
+          ? "这个页面不存在。请返回极风导航首页。"
+          : "This page does not exist. Return to the 极风导航 homepage.";
+        var link = document.getElementById("nf-home");
+        link.href = home;
+        link.textContent = lang === "zh" ? "返回首页" : "Back to home";
+      }
+
+      function probe(index, roots) {
+        if (index >= roots.length) {
+          apply("/");
+          return;
+        }
+        var root = roots[index];
+        fetch(root + "assets/mark.svg", { method: "GET" })
+          .then(function (res) {
+            if (res.ok) apply(root);
+            else probe(index + 1, roots);
+          })
+          .catch(function () { probe(index + 1, roots); });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        probe(0, candidates());
+      });
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="zh/" id="nf-brand">
+      <img src="assets/mark.svg" alt="" id="nf-mark">
+      <strong>极风导航</strong>
+    </a>
+  </header>
+  <main class="notfound">
+    <h1 id="nf-title">页面不存在</h1>
+    <p id="nf-detail">这个页面不存在。请返回极风导航首页。</p>
+    <p><a id="nf-home" href="zh/">返回首页</a></p>
+  </main>
+  <footer class="site-footer">极风导航</footer>
+</body>
+</html>
