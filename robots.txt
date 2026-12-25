@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blue-ling233.github.io/jifeng-nav/sitemap.xml

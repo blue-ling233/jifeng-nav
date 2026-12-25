@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://blue-ling233.github.io/jifeng-nav/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blue-ling233.github.io/jifeng-nav/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blue-ling233.github.io/jifeng-nav/"/>
+  </url>
+  <url>
+    <loc>https://blue-ling233.github.io/jifeng-nav/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blue-ling233.github.io/jifeng-nav/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blue-ling233.github.io/jifeng-nav/"/>
+  </url>
+  <url>
+    <loc>https://blue-ling233.github.io/jifeng-nav/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://blue-ling233.github.io/jifeng-nav/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blue-ling233.github.io/jifeng-nav/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blue-ling233.github.io/jifeng-nav/"/>
+  </url>
+  <url>
+    <loc>https://blue-ling233.github.io/jifeng-nav/zh/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blue-ling233.github.io/jifeng-nav/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://blue-ling233.github.io/jifeng-nav/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blue-ling233.github.io/jifeng-nav/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blue-ling233.github.io/jifeng-nav/"/>
+  </url>
+  <url>
+    <loc>https://blue-ling233.github.io/jifeng-nav/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blue-ling233.github.io/jifeng-nav/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://blue-ling233.github.io/jifeng-nav/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blue-ling233.github.io/jifeng-nav/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blue-ling233.github.io/jifeng-nav/"/>
+  </url>
+</urlset>
